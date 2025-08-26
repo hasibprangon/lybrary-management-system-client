@@ -21,7 +21,7 @@ export default function FeaturedBooks() {
     return (
         <section className=" px-4 max-w-7xl mx-auto">
             <div className=" mb-6">
-                <h2 className="text-2xl md:text-3xl font-bold text-gray-800 text-center">📚 Featured Books</h2>
+                <h2 className="text-2xl md:text-3xl font-bold text-gray-800 text-center">Featured Books</h2>
             </div>
 
             {isLoading && <p>Loading featured books...</p>}
